@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+.menu{
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    display: flex;
+    align-content: center;
+  
+}
+
+
+.one{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    align-self: flex-start;
+}
+.two{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(17, 255, 184);
+    align-self: flex-end;
+    margin: auto;
+    margin-bottom: 0px;
+    margin-left: -100px ;
+}
+
+.three{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 0);
+    align-self: center;
+}
+
+
+.four{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    align-self: flex-start;
+    margin: auto;
+    margin-top: 0px;
+    margin-right: -100px;
+}
+
+.five{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(201, 115, 57);
+    align-self:flex-end;
+}
